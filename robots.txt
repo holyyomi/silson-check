@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://holyyomi.github.io/silson-check/sitemap.xml
