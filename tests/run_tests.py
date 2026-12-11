@@ -2,7 +2,7 @@ import asyncio, os, sys, json
 from playwright.async_api import async_playwright
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-URL = "file://" + os.path.join(BASE, "index.html")
+URL = os.environ.get("TARGET_URL") or ("file://" + os.path.join(BASE, "index.html"))
 OUT = "/workspace/attachments/2026-12-11"
 os.makedirs(OUT, exist_ok=True)
 
